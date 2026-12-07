@@ -22,10 +22,10 @@ export function Footer() {
                     </p>
                 </div>
                 <div className="w-full sm:w-full md:w-1/2 lg:w-1/2 mb-6 text-center inline-block align-top">
-                    <h3 className="my-3 uppercase text-lg font-bold">Atención público</h3>
+                    <h3 className="my-3 uppercase text-lg font-bold">Atención al público</h3>
                     <p className="my-3">
-                        Lunes a Viernes<br/>
-                        8:30 hrs. a 14:00 hrs.   
+                        lunes a viernes<br/>
+                        8:30 hrs. a 14:00 h.   
                     </p>
                 </div>{/*
                 <div className="w-full sm:w-full md:w-1/3 lg:w-1/3 my-6 text-center inline-block align-top">
@@ -38,7 +38,7 @@ export function Footer() {
                 </div> */}
             </section>
             <section className=" mx-auto border-t-2 border-solid border-white border-opacity-10">
-                <p className=" text-center w-full p-4 text-white text-opacity-70">© 2024 Seguros online. All rights reserved</p>
+                <p className=" text-center w-full p-4 text-white text-opacity-70">© 2022 Seguros online. Todos los derechos reservados</p>
             </section>
         </footer>
     );
