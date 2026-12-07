@@ -28,7 +28,7 @@ export default function quienessomos() {
                 ¿Quiere saber de nuestras campañas propuestas para usted?</h2>
                 <hr data-aos-once="true" data-aos="flip-left" className=" block w-1/2 sm:w-1/2 md:w-sm lg:w-sm h-0.5 bg-[#E27905] border-none my-12 sm:my-12 md:my-14 lg:my-16 mx-auto py-0" />
                 <p data-aos-once="true" data-aos="fade-up" className="mx-auto max-w-3xl text-gray-600  text-center text-lg sm:text-lg md:text-xl lg:text-2xl px-6 leading-normal sm:leading-normal md:leading-relaxed lg:leading-relaxed ">
-                Nuestra experiencia, nos ha permitido llegar a más clientes, es por eso que hemos seleccionado para usted precios acordes a sus necesidades mediante campañas a lo largo del año.</p>
+                Nuestra experiencia nos ha permitido llegar a más clientes. Por eso hemos seleccionado para usted precios acordes a sus necesidades mediante campañas a lo largo del año.</p>
             </section>
             <section className=" w-full my-20 sm:my-20 md:my-24 lg:my-28 ">
 
@@ -77,7 +77,7 @@ export default function quienessomos() {
                     <div className=" max-w-screen-lg w-full mx-auto mt-6 text-center grid grid-cols-1 sm:grid-cols-1 md:grid-cols-2 lg:grid-cols-2">
                         <div>
                             <p data-aos-once="true" data-aos="slide-left" className="text-left my-4 bg-[#78C93E] p-3 text-white text-lg sm:text-lg md:text-xl lg:text-2xl">Camión</p>
-                            <p data-aos-once="true" data-aos="slide-left" className="text-left my-4 bg-[#78C93E] p-3 text-white text-lg sm:text-lg md:text-xl lg:text-2xl">Tracto camión</p>
+                            <p data-aos-once="true" data-aos="slide-left" className="text-left my-4 bg-[#78C93E] p-3 text-white text-lg sm:text-lg md:text-xl lg:text-2xl">Tractocamión</p>
                             <p data-aos-once="true" data-aos="slide-left" className="text-left my-4 bg-[#78C93E] p-3 text-white text-lg sm:text-lg md:text-xl lg:text-2xl">Semiremolque</p>
                             <p data-aos-once="true" data-aos="slide-left" className="text-left my-4 bg-[#78C93E] p-3 text-white text-lg sm:text-lg md:text-xl lg:text-2xl">Maquina industrial</p>
                         </div>
